@@ -1,0 +1,122 @@
+[
+    {
+        "player_image": "https://i.ibb.co.com/dyVXFDF/images.jpg",
+        "player_name": "Virat Kohli",
+        "player_country": "India",
+        "player_role": "Batsman",
+        "rating": 9.2,
+        "batting_style": "Right-handed",
+        "bowling_style": "Right-arm medium",
+        "price": "2100000"
+    },
+    {
+        "player_image": "https://i.ibb.co.com/chb0Rkd3/images-1.jpg",
+        "player_name": "Babar Azam",
+        "player_country": "Pakistan",
+        "player_role": "Batsman",
+        "rating": 9.0,
+        "batting_style": "Right-handed",
+        "bowling_style": "Right-arm off-break",
+        "price": "1800000"
+    },
+    {
+        "player_image": "https://i.ibb.co.com/fY8thSQ4/download.jpg",
+        "player_name": "Mustafizur Rahman",
+        "player_country": "Bangladesh",
+        "player_role": "Bowler",
+        "rating": 8,
+        "batting_style": "Left-handed",
+        "bowling_style": "left-arm fast-medium",
+        "price": "1900000"
+    },
+    {
+        "player_image": "https://i.ibb.co.com/BbG2dNV/download-1.jpg",
+        "player_name": "Pat Cummins",
+        "player_country": "Australia",
+        "player_role": "Bowler",
+        "rating": 8.8,
+        "batting_style": "Right-handed",
+        "bowling_style": "Right-arm fast",
+        "price": "2500000"
+    },
+    {
+        "player_image": "https://i.ibb.co.com/Vpw4tjmf/download-2.jpg",
+        "player_name": "Rashid Khan",
+        "player_country": "Afghanistan",
+        "player_role": "Bowler",
+        "rating": 9.1,
+        "batting_style": "Right-handed",
+        "bowling_style": "Right-arm leg-break",
+        "price": "2200000"
+    },
+    {
+        "player_image": "https://i.ibb.co.com/nNDZKWpK/download-3.jpg",
+        "player_name": "Jos Buttler",
+        "player_country": "England",
+        "player_role": "Wicket-keeper Batsman",
+        "rating": 8.9,
+        "batting_style": "Right-handed",
+        "bowling_style": "wicket-keeper",
+        "price": "1700000"
+    },
+    {
+        "player_image": "https://i.ibb.co.com/tM73mYzQ/images-2.jpg",
+        "player_name": "Kane Williamson",
+        "player_country": "New Zealand",
+        "player_role": "Batsman",
+        "rating": 8.7,
+        "batting_style": "Right-handed",
+        "bowling_style": "Right-arm off-break",
+        "price": "1600000"
+    },
+    {
+        "player_image": "https://i.ibb.co.com/GQLqP64Z/download-4.jpg",
+        "player_name": "Kagiso Rabada",
+        "player_country": "South Africa",
+        "player_role": "Bowler",
+        "rating": 8.6,
+        "batting_style": "Left-handed",
+        "bowling_style": "Right-arm fast",
+        "price": "1500000"
+    },
+    {
+        "player_image": "https://i.ibb.co.com/yBW5KVtL/images-3.jpg",
+        "player_name": "Wanindu Hasaranga",
+        "player_country": "Sri Lanka",
+        "player_role": "All-rounder",
+        "rating": 8.5,
+        "batting_style": "Right-handed",
+        "bowling_style": "Right-arm leg-break",
+        "price": "1400000"
+    },
+    {
+        "player_image": "https://i.ibb.co.com/5hpL7pn2/download-5.jpg",
+        "player_name": "Andre Russell",
+        "player_country": "West Indies",
+        "player_role": "All-rounder",
+        "rating": 8.8,
+        "batting_style": "Right-handed",
+        "bowling_style": "Right-arm fast",
+        "price": "2000000"
+    },
+    {
+        "player_image": "https://i.ibb.co.com/wr6bDcDZ/download-6.jpg",
+        "player_name": "Ben Stokes",
+        "player_country": "England",
+        "player_role": "All-rounder",
+        "rating": 9.3,
+        "batting_style": "Left-handed",
+        "bowling_style": "Right-arm fast-medium",
+        "price": "2300000"
+    },
+    {
+        "player_image": "https://i.ibb.co.com/C56hw6dP/images-4.jpg",
+        "player_name": "Jasprit Bumrah",
+        "player_country": "India",
+        "player_role": "Bowler",
+        "rating": 9.4,
+        "batting_style": "Right-handed",
+        "bowling_style": "Right-arm fast",
+        "price": "2400000"
+    }
+]
